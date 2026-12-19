@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "052d5925f029d211b727fa213fa73045",
+    "content-hash": "8da2b50ad3759a0eaf090eaa41c838a7",
     "packages": [
         {
             "name": "j7-dev/tgm-plugin-activation-forked",
@@ -58,16 +58,16 @@
         },
         {
             "name": "j7-dev/wp-plugin-trait",
-            "version": "0.2.19",
+            "version": "dev-fix/release-asset-only-updates",
             "source": {
                 "type": "git",
                 "url": "https://github.com/j7-dev/wp-plugin-trait.git",
-                "reference": "0dd6066956644ac9b7889e3dac4d9a086732a2e5"
+                "reference": "035e0d0b9f877cf34963bf12cda200f1578aa6e1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/0dd6066956644ac9b7889e3dac4d9a086732a2e5",
-                "reference": "0dd6066956644ac9b7889e3dac4d9a086732a2e5",
+                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/035e0d0b9f877cf34963bf12cda200f1578aa6e1",
+                "reference": "035e0d0b9f877cf34963bf12cda200f1578aa6e1",
                 "shasum": ""
             },
             "require": {
@@ -81,6 +81,7 @@
                 "phpcompatibility/php-compatibility": "@stable",
                 "phpstan/extension-installer": "@stable",
                 "phpstan/phpstan": "@stable",
+                "phpunit/phpunit": "^9.6",
                 "squizlabs/php_codesniffer": "@stable",
                 "wp-coding-standards/wpcs": "@stable"
             },
@@ -111,9 +112,10 @@
             ],
             "support": {
                 "issues": "https://github.com/j7-dev/wp-plugin-trait/issues",
-                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/0.2.19"
+                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/fix/release-asset-only-updates"
             },
-            "time": "2026-02-23T08:13:08+00:00"
+            "time": "2026-12-19T04:53:05+00:00",
+            "published-time": "2026-12-19T04:53:10+00:00"
         },
         {
             "name": "kucrut/vite-for-wp",
@@ -3035,10 +3037,18 @@
             "time": "2025-08-10T04:54:36+00:00"
         }
     ],
-    "aliases": [],
+    "aliases": [
+        {
+            "package": "j7-dev/wp-plugin-trait",
+            "version": "dev-fix/release-asset-only-updates",
+            "alias": "0.2.21",
+            "alias_normalized": "0.2.21.0"
+        }
+    ],
     "minimum-stability": "stable",
     "stability-flags": {
         "dealerdirect/phpcodesniffer-composer-installer": 0,
+        "j7-dev/wp-plugin-trait": 20,
         "php-stubs/woocommerce-stubs": 0,
         "php-stubs/wordpress-stubs": 0,
         "phpcompatibility/php-compatibility": 0,
@@ -3051,5 +3061,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }
