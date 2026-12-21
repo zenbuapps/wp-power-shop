@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8da2b50ad3759a0eaf090eaa41c838a7",
+    "content-hash": "8b767499569dae883fbfb159264b1bd1",
     "packages": [
         {
             "name": "j7-dev/tgm-plugin-activation-forked",
@@ -58,16 +58,16 @@
         },
         {
             "name": "j7-dev/wp-plugin-trait",
-            "version": "dev-fix/release-asset-only-updates",
+            "version": "0.2.21",
             "source": {
                 "type": "git",
                 "url": "https://github.com/j7-dev/wp-plugin-trait.git",
-                "reference": "035e0d0b9f877cf34963bf12cda200f1578aa6e1"
+                "reference": "a610df9873e5591498d193ab2da71d9297d9eaec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/035e0d0b9f877cf34963bf12cda200f1578aa6e1",
-                "reference": "035e0d0b9f877cf34963bf12cda200f1578aa6e1",
+                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/a610df9873e5591498d193ab2da71d9297d9eaec",
+                "reference": "a610df9873e5591498d193ab2da71d9297d9eaec",
                 "shasum": ""
             },
             "require": {
@@ -112,10 +112,10 @@
             ],
             "support": {
                 "issues": "https://github.com/j7-dev/wp-plugin-trait/issues",
-                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/fix/release-asset-only-updates"
+                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/0.2.21"
             },
-            "time": "2026-12-19T04:53:05+00:00",
-            "published-time": "2026-12-19T04:53:10+00:00"
+            "time": "2026-12-21T05:47:33+00:00",
+            "published-time": "2026-12-21T05:48:15+00:00"
         },
         {
             "name": "kucrut/vite-for-wp",
@@ -3037,18 +3037,10 @@
             "time": "2025-08-10T04:54:36+00:00"
         }
     ],
-    "aliases": [
-        {
-            "package": "j7-dev/wp-plugin-trait",
-            "version": "dev-fix/release-asset-only-updates",
-            "alias": "0.2.21",
-            "alias_normalized": "0.2.21.0"
-        }
-    ],
+    "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
         "dealerdirect/phpcodesniffer-composer-installer": 0,
-        "j7-dev/wp-plugin-trait": 20,
         "php-stubs/woocommerce-stubs": 0,
         "php-stubs/wordpress-stubs": 0,
         "phpcompatibility/php-compatibility": 0,

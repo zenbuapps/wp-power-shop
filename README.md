@@ -40,7 +40,7 @@ The plugin is part of the **Powerhouse** ecosystem — a suite of premium WordPr
 | PHP | 8.0 |
 | WordPress | 5.7 |
 | WooCommerce | 7.6.0 |
-| [Powerhouse](https://github.com/zenbuapps/wp-powerhouse) | 3.3.20 |
+| [Powerhouse](https://github.com/zenbuapps/wp-powerhouse) | 3.6.4 |
 
 ---
 
