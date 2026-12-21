@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8b767499569dae883fbfb159264b1bd1",
+    "content-hash": "f8c46f697f54e0607787a61b658df39c",
     "packages": [
         {
             "name": "j7-dev/tgm-plugin-activation-forked",
@@ -58,16 +58,16 @@
         },
         {
             "name": "j7-dev/wp-plugin-trait",
-            "version": "0.2.21",
+            "version": "0.2.22",
             "source": {
                 "type": "git",
                 "url": "https://github.com/j7-dev/wp-plugin-trait.git",
-                "reference": "a610df9873e5591498d193ab2da71d9297d9eaec"
+                "reference": "ca023c9030c8fc2e98d0b55f231e2549749edebd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/a610df9873e5591498d193ab2da71d9297d9eaec",
-                "reference": "a610df9873e5591498d193ab2da71d9297d9eaec",
+                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/ca023c9030c8fc2e98d0b55f231e2549749edebd",
+                "reference": "ca023c9030c8fc2e98d0b55f231e2549749edebd",
                 "shasum": ""
             },
             "require": {
@@ -112,10 +112,10 @@
             ],
             "support": {
                 "issues": "https://github.com/j7-dev/wp-plugin-trait/issues",
-                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/0.2.21"
+                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/0.2.22"
             },
-            "time": "2026-12-21T05:47:33+00:00",
-            "published-time": "2026-12-21T05:48:15+00:00"
+            "time": "2026-12-21T06:28:59+00:00",
+            "published-time": "2026-12-21T06:29:06+00:00"
         },
         {
             "name": "kucrut/vite-for-wp",

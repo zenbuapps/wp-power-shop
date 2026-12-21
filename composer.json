@@ -37,7 +37,7 @@
   },
   "require": {
     "kucrut/vite-for-wp": "^0.10.0",
-    "j7-dev/wp-plugin-trait": "^0.2.21"
+    "j7-dev/wp-plugin-trait": "^0.2.22"
   },
   "require-dev": {
     "squizlabs/php_codesniffer": "@stable",
