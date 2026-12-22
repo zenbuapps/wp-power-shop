@@ -10,7 +10,7 @@
 - Admin page URL: `admin.php?page=power-shop`
 
 ## Dependencies
-- Required plugins: WooCommerce (7.6.0+), Powerhouse (3.3.20+)
+- Required plugins: WooCommerce (7.6.0+), Powerhouse (3.6.4+)
 - Shared library: `antd-toolkit` (workspace package)
 - PHP trait library: `j7-dev/wp-plugin-trait`
 

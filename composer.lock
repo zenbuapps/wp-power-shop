@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "052d5925f029d211b727fa213fa73045",
+    "content-hash": "fddacfb92cb0d20fda3d4dc00bbad276",
     "packages": [
         {
             "name": "j7-dev/tgm-plugin-activation-forked",
@@ -58,16 +58,16 @@
         },
         {
             "name": "j7-dev/wp-plugin-trait",
-            "version": "0.2.19",
+            "version": "0.2.23",
             "source": {
                 "type": "git",
                 "url": "https://github.com/j7-dev/wp-plugin-trait.git",
-                "reference": "0dd6066956644ac9b7889e3dac4d9a086732a2e5"
+                "reference": "5312cc7955c51a978f94282421adb33973df8300"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/0dd6066956644ac9b7889e3dac4d9a086732a2e5",
-                "reference": "0dd6066956644ac9b7889e3dac4d9a086732a2e5",
+                "url": "https://api.github.com/repos/j7-dev/wp-plugin-trait/zipball/5312cc7955c51a978f94282421adb33973df8300",
+                "reference": "5312cc7955c51a978f94282421adb33973df8300",
                 "shasum": ""
             },
             "require": {
@@ -81,6 +81,7 @@
                 "phpcompatibility/php-compatibility": "@stable",
                 "phpstan/extension-installer": "@stable",
                 "phpstan/phpstan": "@stable",
+                "phpunit/phpunit": "^9.6",
                 "squizlabs/php_codesniffer": "@stable",
                 "wp-coding-standards/wpcs": "@stable"
             },
@@ -111,9 +112,10 @@
             ],
             "support": {
                 "issues": "https://github.com/j7-dev/wp-plugin-trait/issues",
-                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/0.2.19"
+                "source": "https://github.com/j7-dev/wp-plugin-trait/tree/0.2.23"
             },
-            "time": "2026-02-23T08:13:08+00:00"
+            "time": "2026-12-21T08:50:33+00:00",
+            "published-time": "2026-12-21T08:50:41+00:00"
         },
         {
             "name": "kucrut/vite-for-wp",
@@ -3051,5 +3053,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }
