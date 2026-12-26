@@ -57,13 +57,14 @@ final class AddToCartHook {
 	 *
 	 * @param array<string, mixed> $cart_item_data 既有 cart_item_data
 	 * @param int                  $product_id     商品 ID
-	 * @param int                  $variation_id   Variation ID（0 表示非變體）
+	 * @param mixed                $variation_id   Variation ID（0 / 空白表示非變體）。刻意不宣告 int：
+	 *                                             WooCommerce Subscriptions 會傳入空字串 ''，宣告 int 會 TypeError
 	 *
 	 * @return array<string, mixed> 注入後的 cart_item_data（命中時含 profit_shop_id）
 	 *
 	 * @phpstan-ignore-next-line
 	 */
-	public function inject_profit_shop_id( array $cart_item_data, int $product_id, int $variation_id ): array {
+	public function inject_profit_shop_id( array $cart_item_data, int $product_id, $variation_id ): array {
 		// 若上游（例如 ajax payload）已帶 profit_shop_id，尊重之，不重覆注入
 		if ( isset( $cart_item_data['profit_shop_id'] ) ) {
 			return $cart_item_data;
