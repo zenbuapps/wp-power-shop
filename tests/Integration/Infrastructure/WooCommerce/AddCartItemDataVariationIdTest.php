@@ -7,8 +7,8 @@
  * WooCommerce 的一般加購（網址 `?add-to-cart=`、商品頁按鈕、`?wc-ajax=add_to_cart`）
  * 套用 `woocommerce_add_to_cart_validation` 時**只給 3 個參數**，不含 $variation_id。
  * WooCommerce Subscriptions 的 `WC_Subscriptions_Cart_Validator::maybe_empty_cart()`
- * 於是取用自己的預設值 `$variation_id = ''`，並在「不允許混合結帳」（外掛預設值）時
- * 原樣轉傳給 `woocommerce_add_cart_item_data`。
+ * 於是取用自己的預設值 `$variation_id = ''`，並在「混合結帳」關閉時
+ * （`woocommerce_subscriptions_multiple_purchase` 不是 'yes'）原樣轉傳給 `woocommerce_add_cart_item_data`。
  *
  * 本外掛有兩個 callback 掛在該 filter（priority 5 / 10），原本都宣告 `int $variation_id`
  * ⇒ PHP 8 拋 TypeError ⇒ 訂閱商品加入購物車回 500。**與商品是否屬於賣場無關**。
@@ -218,6 +218,9 @@ final class AddCartItemDataVariationIdTest extends TestCase {
 		if ( ! class_exists( 'WC_Subscriptions_Cart_Validator' ) ) {
 			$this->markTestSkipped( 'WooCommerce Subscriptions 未安裝（以 .wp-env.override.json 掛入本機的付費外掛）' );
 		}
+
+		// 只有混合結帳關閉時，訂閱外掛才會在驗證階段轉傳空字串
+		\update_option( 'woocommerce_subscriptions_multiple_purchase', 'no' );
 
 		$product = new \WC_Product_Subscription();
 		$product->set_name( 'Variation Id Subscription ' . uniqid() );
