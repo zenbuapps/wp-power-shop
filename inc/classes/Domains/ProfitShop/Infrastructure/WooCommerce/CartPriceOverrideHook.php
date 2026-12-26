@@ -317,11 +317,19 @@ final class CartPriceOverrideHook {
 	 *
 	 * @param array<string, mixed> $cart_item_data 既有 cart_item_data
 	 * @param int                  $product_id     商品 ID
-	 * @param int                  $variation_id   Variation ID（0 表示非變體）
+	 * @param mixed                $variation_id   Variation ID（0 / 空白表示非變體）。刻意不宣告 int，見方法開頭說明
 	 *
 	 * @return array<string, mixed> 增補後的 cart_item_data
 	 */
-	public function add_cart_item_data( array $cart_item_data, int $product_id, int $variation_id ): array {
+	public function add_cart_item_data( array $cart_item_data, int $product_id, $variation_id ): array {
+		/*
+		* WooCommerce Subscriptions 的 WC_Subscriptions_Cart_Validator::maybe_empty_cart()
+		* 在一般加購時會以 $variation_id = '' 套用本 filter（WooCommerce 驗證階段只給 3 個參數，
+		* 它取用自己的預設值）。宣告 int 會 TypeError ⇒ 訂閱商品加入購物車回 500。
+		* 轉換後一律是 int，下方簽章與取價的行為與傳入 0 完全相同。
+		*/
+		$variation_id = \is_scalar( $variation_id ) ? (int) $variation_id : 0;
+
 		/*
 		* 🔴 關閉點 (1)：每次進來先無條件清空。
 		*
